@@ -237,6 +237,7 @@
             cursor: pointer;
         }
     </style>
+    @include('partials.clarity')
 </head>
 
 <body>
