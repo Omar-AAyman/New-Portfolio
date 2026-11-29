@@ -19,7 +19,6 @@
     </source>
     <php>
         <env name="APP_ENV" value="testing"/>
-        <env name="APP_KEY" value="base64:KPC2gElCmTIUb4s54mtAhhGj5kJ4noT81qAyncJxNF8=" force="true"/>
         <env name="VISITOR_NOTIFY_ENABLED" value="false" force="true"/>
         <env name="CLARITY_PROJECT_ID" value="" force="true"/>
         <env name="APP_MAINTENANCE_DRIVER" value="file"/>
