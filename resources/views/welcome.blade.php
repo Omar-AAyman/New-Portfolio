@@ -43,6 +43,7 @@
     <link rel="stylesheet" href="{{ asset('assets/css/lightgallery.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('assets/css/animate.css') }}" />
     <link rel="stylesheet" href="{{ asset('assets/css/style.css') }}" />
+    @include('partials.clarity')
 </head>
 
 <body id="home" class="st-get-sidebar">

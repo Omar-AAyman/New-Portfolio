@@ -47,6 +47,7 @@
             }
         </style>
     @endif
+    @include('partials.clarity')
 </head>
 
 <body id="home">
