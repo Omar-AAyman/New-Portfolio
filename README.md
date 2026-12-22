@@ -1,5 +1,7 @@
 # Omar Ayman - Personal Portfolio
 
+[![Tests](https://github.com/Omar-AAyman/New-Portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Omar-AAyman/New-Portfolio/actions/workflows/tests.yml)
+
 A premium, full-stack Laravel portfolio website featuring dynamic blog system, multi-language support (EN/AR), and modern UI/UX design.
 
 ## 🌟 Features
